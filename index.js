@@ -89,7 +89,7 @@ const startRound = (roomId) => {
         room.currentDrawerIndex++;
     }
 
-    if (room.round > room.maxRounds) {
+    if (room.round > room.settings.rounds) {
         endGame(roomId);
         return;
     }
